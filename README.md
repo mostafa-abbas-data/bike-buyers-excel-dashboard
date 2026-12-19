@@ -41,7 +41,8 @@ One row per customer.
 | Age-Brackets | Age group (added during cleaning) |
 | Purchased Bike | Yes / No |
 
-https://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IYmdoeHVMV3Y2cW5qNzBnclR6SGRMVXxBQnJ0NjluMXRWZThYdDBPd21GN213Z2hmajY2dGVYRXBuZGJQQkw4c21hY045N1JsRGRiTnlyd0RLTTJyOWR1ZnZJcXRZQTFDdjh2RTI2QWJPTzNUU1MxUEpINGgwbEdfTk5r&q=https%3A%2F%2Fgithub.com%2FAlexTheAnalyst%2FExcel-Tutorial%2Fblob%2Fmain%2FExcel%2520Project%2520Dataset.xlsx&v=opJgMj1IUrc
+**Source:** the bike buyers dataset from Alex The Analyst's Excel tutorial series, used here for practice.
+
 ## Data Cleaning
 
 Comparing the raw and cleaned data shows exactly what changed:
@@ -78,7 +79,7 @@ The dashboard sheet shows three charts built from pivot tables, with slicers for
 - Customers by age bracket and purchase decision
 - Customers by commute distance and purchase decision
 
-![Uploading Bike_Sales_Dashboard_Professional.png…]()
+![Bike Sales Dashboard](Bike_Sales_Dashboard_Professional.png)
 
 ## Key Findings
 
